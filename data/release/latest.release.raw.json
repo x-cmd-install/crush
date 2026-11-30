@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6299,
       "digest": "sha256:db4ee84fba1f5e3a536a6f7a4b3f5ba6c9935558a3e74d1afc7bcd8b598db997",
-      "download_count": 2445,
+      "download_count": 3053,
       "created_at": "2026-11-27T13:39:17Z",
       "updated_at": "2026-11-27T13:39:18Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10103,
       "digest": "sha256:f84254a1f2e6f36a9792c59a39cf8aa6ccad3dd1e3ced576a045ab55a8155e7b",
-      "download_count": 2345,
+      "download_count": 2900,
       "created_at": "2026-11-27T13:39:17Z",
       "updated_at": "2026-11-27T13:39:18Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/checksums.txt.sigstore.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 32206740,
       "digest": "sha256:62e1fb9b784c6ba4e9d5483c41e3559298216424fcbe46701fe5c8aea6497948",
-      "download_count": 21,
+      "download_count": 28,
       "created_at": "2026-11-27T13:39:10Z",
       "updated_at": "2026-11-27T13:39:16Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush-0.104.0-1.x86_64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2886786,
       "digest": "sha256:93e390195f3a6b86039b1e7b69ea03244f7d6fd4f10d7cfe975774693e814049",
-      "download_count": 122,
+      "download_count": 168,
       "created_at": "2026-11-27T13:39:08Z",
       "updated_at": "2026-11-27T13:39:09Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush-0.104.0.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 30033377,
       "digest": "sha256:addc8b570356b4d281f2776ffb94a71630a2cd4c1626989280e54189fe9106dc",
-      "download_count": 74,
+      "download_count": 103,
       "created_at": "2026-11-27T13:39:09Z",
       "updated_at": "2026-11-27T13:39:15Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_aarch64.apk"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 31186244,
       "digest": "sha256:980f5fff973898c2988bfb3b66107501940fb48247732f52a31b242b6917f510",
-      "download_count": 34,
+      "download_count": 55,
       "created_at": "2026-11-27T13:39:16Z",
       "updated_at": "2026-11-27T13:39:17Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 30980543,
       "digest": "sha256:7d46624111dc88724bba59ffbf06075edc8417ee6432688ff70c23493288cb68",
-      "download_count": 24,
+      "download_count": 31,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:08Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Android_arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 28760408,
       "digest": "sha256:211ded0d51cef7952bc0bc1b8217e2d5d816c23a4881b3fb857443d59d5a2584",
-      "download_count": 19,
+      "download_count": 25,
       "created_at": "2026-11-27T13:39:15Z",
       "updated_at": "2026-11-27T13:39:17Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_arm64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 30564737,
       "digest": "sha256:673513f0d283bec45873683465b9a01f72f6cd14347ad7f70a1417848e09fa60",
-      "download_count": 22,
+      "download_count": 29,
       "created_at": "2026-11-27T13:39:09Z",
       "updated_at": "2026-11-27T13:39:16Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_armv7.apk"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 30246133,
       "digest": "sha256:3cd1ce44e26755159c5873bcc684b5011c55c55fc1e14dece6a752d0265a9b24",
-      "download_count": 997,
+      "download_count": 1455,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:09Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Darwin_arm64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 32670532,
       "digest": "sha256:a4f7f3897ceb505c464d9526a38b52b4c30abd0973843479d261d72c525e17d9",
-      "download_count": 46,
+      "download_count": 60,
       "created_at": "2026-11-27T13:39:08Z",
       "updated_at": "2026-11-27T13:39:16Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Darwin_x86_64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 28774221,
       "digest": "sha256:f89ae37cb2dd525692c324f8c6010ff19e1fd11eddf9a0228677e0270b5cdbc0",
-      "download_count": 178,
+      "download_count": 279,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:07Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Linux_arm64.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 29229884,
       "digest": "sha256:74b1f8b0906c9b311b1a7183146d60945c1cbd0f0afb8a41127a5baaebe3e317",
-      "download_count": 27,
+      "download_count": 32,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:07Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Linux_armv7.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 29174725,
       "digest": "sha256:8fc4be7b5467ee5ab467d629746fb9ccc02ca6dd25d6fdde52530677d7fd0aab",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:08Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Linux_i386.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 31195451,
       "digest": "sha256:e18659eaa503183c8e9bb30931c493d0384dd28a0b18c644e38313507bc2a405",
-      "download_count": 3432,
+      "download_count": 4663,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:07Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Linux_x86_64.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 292025,
       "digest": "sha256:e732436f3b663164cd46b01ba35d3cca714e64397ad0daa355b590fd2808efc2",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-27T13:39:17Z",
       "updated_at": "2026-11-27T13:39:17Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Linux_x86_64.tar.gz.sbom.json"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 29419798,
       "digest": "sha256:d0e83b9ee3356f4c0e880cabd400e180d0fd790f02decf2616f71fc641dd9036",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-27T13:39:08Z",
       "updated_at": "2026-11-27T13:39:09Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Netbsd_arm64.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 32031343,
       "digest": "sha256:d47eaa3c6128b62320818e92423996fe6dc014efb300073daf02bb46b7e1e9f9",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-11-27T13:39:08Z",
       "updated_at": "2026-11-27T13:39:15Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Netbsd_x86_64.tar.gz"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 32045410,
       "digest": "sha256:15f1f8424515229e7325fdf96869e5daaa6f3787afac792aa78df265607f4d38",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:08Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Openbsd_x86_64.tar.gz"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 28786135,
       "digest": "sha256:2bf62a485ed9109df76d9760971383ef2cbb7d2040da6b767ea417031e2bdca3",
-      "download_count": 29,
+      "download_count": 33,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:08Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Windows_arm64.zip"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 30183749,
       "digest": "sha256:31cb9027cb43285112b28d710b157b3613d310b19e60fe9f9a6aa593dabb199d",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-11-27T13:39:06Z",
       "updated_at": "2026-11-27T13:39:08Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Windows_i386.zip"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 31749474,
       "digest": "sha256:2a306e2b0c7ab24ef1a59efc9b53f79e95d0a97a97c0e5244ac164eedc620e9e",
-      "download_count": 341,
+      "download_count": 515,
       "created_at": "2026-11-27T13:38:59Z",
       "updated_at": "2026-11-27T13:39:08Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Windows_x86_64.zip"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 30628679,
       "digest": "sha256:b8d27e3f6ec45b94a3c4eabc55464e3ae3c69381ec3da0529b8975fa02dcc0d0",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-11-27T13:39:09Z",
       "updated_at": "2026-11-27T13:39:15Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_x86.apk"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 32721701,
       "digest": "sha256:ed134e8879e9fbc17919fee90d2afd06c9a9169c36e768a53fccfef3a0ededf9",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-11-27T13:39:09Z",
       "updated_at": "2026-11-27T13:39:16Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_x86_64.apk"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 28284,
       "digest": "sha256:2ff32e2cfa8d566071b3bf1bd6e17124958d4a6608cadb60f7e62a0c069d906f",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-11-27T13:42:05Z",
       "updated_at": "2026-11-27T13:42:05Z",
       "browser_download_url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/packslip.sigstore.json"
