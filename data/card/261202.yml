@@ -1,0 +1,166 @@
+about:
+  description: "Glamourous agentic coding for all 💘"
+  license: NOASSERTION
+  homepage: 
+  head: 9bce86a
+  archived: false
+  latestVersion: "nightly"
+  latestRelease: "v0.104.0"
+  latestPrerelease: "nightly"
+  collectedAt: 2026-12-02T21:52:25Z
+timeline:
+  created: 2025-05-21
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-11-27
+  lastPrerelease: 2026-12-02
+popularity:
+  star: 29268
+  watcher: 138
+  fork: 2418
+  release: 202
+  contributor: 151
+  pullRequest: 2795
+  issue: 1366
+language:
+  Go: 8181449
+  Go Template: 50436
+  JavaScript: 15274
+  CSS: 9803
+  HTML: 5826
+  Nix: 1043
+  Shell: 716
+totalBytes: 8264547
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 6
+    mergedPR: 134
+    openPR: 83
+    closedIssue: 9
+    openIssue: 36
+    commit: 377
+  last60d:
+    since: 2026-10-03
+    release: 10
+    mergedPR: 199
+    openPR: 126
+    closedIssue: 25
+    openIssue: 59
+    commit: 599
+  last90d:
+    since: 2026-09-03
+    release: 18
+    mergedPR: 284
+    openPR: 202
+    closedIssue: 57
+    openIssue: 100
+    commit: 775
+  last180d:
+    since: 2026-06-05
+    release: 40
+    mergedPR: 501
+    openPR: 259
+    closedIssue: 139
+    openIssue: 202
+    commit: 1312
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 1119
+    openPR: 287
+    closedIssue: 496
+    openIssue: 288
+    commit: 2569
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 1740
+    openPR: 287
+    closedIssue: 1060
+    openIssue: 306
+    commit: 4922
+total:
+  release: 202
+  mergedPR: 1740
+  openPR: 287
+  closedIssue: 1060
+  openIssue: 306
+  commit: 4922
+---
+path: /home/runner/.x-repo/github.com/charmbracelet/crush
+collectedAt: 2026-12-02T21:52:39Z
+loc:
+  Go:
+    code: 193632
+    comments: 32436
+    blanks: 30439
+    files: 1181
+  Yaml:
+    code: 17783
+    comments: 3
+    blanks: 1100
+    files: 17
+  Json:
+    code: 2276
+    comments: 0
+    blanks: 0
+    files: 3
+  Svg:
+    code: 1624
+    comments: 2
+    blanks: 7
+    files: 6
+  Pan:
+    code: 787
+    comments: 1
+    blanks: 76
+    files: 17
+  JavaScript:
+    code: 441
+    comments: 30
+    blanks: 34
+    files: 2
+  Css:
+    code: 429
+    comments: 30
+    blanks: 77
+    files: 2
+  Sql:
+    code: 415
+    comments: 170
+    blanks: 75
+    files: 23
+  Html:
+    code: 195
+    comments: 0
+    blanks: 17
+    files: 3
+  Sh:
+    code: 89
+    comments: 35
+    blanks: 14
+    files: 4
+  Nix:
+    code: 35
+    comments: 4
+    blanks: 5
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4839
+    blanks: 1559
+    files: 48
+  Text:
+    code: 0
+    comments: 79
+    blanks: 18
+    files: 2
+total:
+  code: 218608
+  comments: 37742
+  blanks: 33487
+  files: 1309
+---
+
+---
