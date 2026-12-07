@@ -38,22 +38,22 @@ Total: **219,005** lines of code across **1229** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,280 · **Forks**: 2,425 · **Open issues**: 1,372 · **Contributors**: 152
+- **Stars**: 29,289 · **Forks**: 2,427 · **Open issues**: 1,373 · **Contributors**: 152
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 1755 · **Open PRs**: 289 · **Closed issues**: 1062 · **Open issues**: 310 · **Commits**: 4947
+- **Releases**: 203 · **Merged PRs**: 1755 · **Open PRs**: 291 · **Closed issues**: 1063 · **Open issues**: 310 · **Commits**: 4947
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 134 | 82 | 8 | 37 | 0 |
-| last60d | 2026-10-07 | 11 | 209 | 121 | 23 | 62 | 0 |
-| 90d | 2026-09-07 | 19 | 290 | 201 | 57 | 99 | 0 |
-| last180d | 2026-06-09 | 40 | 511 | 260 | 140 | 202 | 0 |
-| 360d | 2025-12-11 | 100 | 1120 | 289 | 487 | 292 | 0 |
-| last720d | 2024-12-16 | 100 | 1755 | 289 | 1062 | 310 | 4947 |
+| 30d | 2026-11-07 | 6 | 132 | 83 | 9 | 37 | 373 |
+| last60d | 2026-10-08 | 11 | 205 | 123 | 24 | 62 | 609 |
+| 90d | 2026-09-08 | 19 | 288 | 202 | 57 | 99 | 725 |
+| last180d | 2026-06-10 | 40 | 511 | 262 | 141 | 201 | 1321 |
+| 360d | 2025-12-12 | 100 | 1119 | 291 | 486 | 292 | 2517 |
+| last720d | 2024-12-17 | 100 | 1755 | 291 | 1063 | 310 | 4947 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for crush lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:05:59Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T08:36:07Z._
