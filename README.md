@@ -14,13 +14,13 @@ x install crush
 
 ## Code insight
 
-Total: **238,179** lines of code across **1330** files in the top 5 languages.
+Total: **238,238** lines of code across **1330** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 214,539 | 36,144 | 33,881 | 1286 |
+| Go | 214,545 | 36,146 | 33,881 | 1286 |
 | Yaml | 17,526 | 3 | 1,283 | 17 |
-| Json | 2,076 | 0 | 0 | 3 |
+| Json | 2,129 | 0 | 0 | 3 |
 | Svg | 1,624 | 2 | 7 | 6 |
 | Pan | 811 | 1 | 80 | 18 |
 
@@ -33,27 +33,27 @@ Total: **238,179** lines of code across **1330** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 29,374 · **Forks**: 2,437 · **Open issues**: 1,380 · **Contributors**: 154
+- **Stars**: 29,594 · **Forks**: 2,419 · **Open issues**: 1,380 · **Contributors**: 154
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 1779 · **Open PRs**: 304 · **Closed issues**: 1078 · **Open issues**: 302 · **Commits**: 5032
+- **Releases**: 204 · **Merged PRs**: 1780 · **Open PRs**: 307 · **Closed issues**: 1079 · **Open issues**: 301 · **Commits**: 5036
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 7 | 142 | 100 | 11 | 39 | 446 |
-| last60d | 2026-10-12 | 10 | 220 | 139 | 25 | 63 | 689 |
-| 90d | 2026-09-12 | 19 | 290 | 203 | 52 | 94 | 809 |
-| last180d | 2026-06-14 | 41 | 532 | 274 | 141 | 189 | 1405 |
-| 360d | 2025-12-16 | 100 | 1132 | 304 | 492 | 285 | 2601 |
-| last720d | 2024-12-21 | 100 | 1779 | 304 | 1078 | 302 | 5032 |
+| 30d | 2026-11-12 | 7 | 140 | 104 | 10 | 37 | 450 |
+| last60d | 2026-10-13 | 10 | 221 | 142 | 24 | 63 | 693 |
+| 90d | 2026-09-13 | 18 | 289 | 205 | 52 | 94 | 813 |
+| last180d | 2026-06-15 | 40 | 532 | 278 | 140 | 188 | 1409 |
+| 360d | 2025-12-17 | 100 | 1127 | 307 | 491 | 285 | 2605 |
+| last720d | 2024-12-22 | 100 | 1780 | 307 | 1079 | 301 | 5036 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for crush lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:40:38Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:59:14Z._
