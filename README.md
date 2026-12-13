@@ -38,22 +38,22 @@ Total: **238,238** lines of code across **1330** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,594 · **Forks**: 2,419 · **Open issues**: 1,380 · **Contributors**: 154
+- **Stars**: 29,649 · **Forks**: 2,421 · **Open issues**: 1,380 · **Contributors**: 154
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 1780 · **Open PRs**: 307 · **Closed issues**: 1079 · **Open issues**: 301 · **Commits**: 5036
+- **Releases**: 204 · **Merged PRs**: 1780 · **Open PRs**: 318 · **Closed issues**: 1079 · **Open issues**: 301 · **Commits**: 5037
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 7 | 140 | 104 | 10 | 37 | 450 |
-| last60d | 2026-10-13 | 10 | 221 | 142 | 24 | 63 | 693 |
-| 90d | 2026-09-13 | 18 | 289 | 205 | 52 | 94 | 813 |
-| last180d | 2026-06-15 | 40 | 532 | 278 | 140 | 188 | 1409 |
-| 360d | 2025-12-17 | 100 | 1127 | 307 | 491 | 285 | 2605 |
-| last720d | 2024-12-22 | 100 | 1780 | 307 | 1079 | 301 | 5036 |
+| 30d | 2026-11-13 | 6 | 139 | 111 | 10 | 35 | 405 |
+| last60d | 2026-10-14 | 10 | 218 | 152 | 23 | 61 | 657 |
+| 90d | 2026-09-14 | 18 | 282 | 214 | 51 | 93 | 771 |
+| last180d | 2026-06-16 | 40 | 531 | 289 | 140 | 187 | 1349 |
+| 360d | 2025-12-18 | 100 | 1120 | 318 | 490 | 285 | 2558 |
+| last720d | 2024-12-23 | 100 | 1780 | 318 | 1079 | 301 | 5037 |
 
 ## Release assets
 
@@ -125,6 +125,14 @@ Total: **238,238** lines of code across **1330** files in the top 5 languages.
 | [crush_1.0.0_x86_64.apk](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_x86_64.apk) | 32.2 MiB | `other` |
 | [packslip.sigstore.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/packslip.sigstore.json) | 27.4 KiB | `other` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/crush). **5** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.105.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for crush lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `crush` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -134,4 +142,4 @@ Install metadata for crush lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:59:14Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:55:23Z._
