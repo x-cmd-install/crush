@@ -14,13 +14,13 @@ x install crush
 
 ## Code insight
 
-Total: **244,158** lines of code across **1357** files in the top 5 languages.
+Total: **254,097** lines of code across **1450** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 220,435 | 36,903 | 34,567 | 1313 |
-| Yaml | 17,526 | 3 | 1,283 | 17 |
-| Json | 2,159 | 0 | 0 | 3 |
+| Go | 230,457 | 37,693 | 35,845 | 1406 |
+| Yaml | 17,425 | 5 | 886 | 17 |
+| Json | 2,176 | 0 | 0 | 3 |
 | Svg | 1,624 | 2 | 7 | 6 |
 | Pan | 811 | 1 | 80 | 18 |
 
@@ -32,98 +32,98 @@ Total: **244,158** lines of code across **1357** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `nightly` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Latest**: `nightly` (2026-12-17)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 29,734 · **Forks**: 2,431 · **Open issues**: 1,386 · **Contributors**: 156
+- **Stars**: 29,752 · **Forks**: 2,429 · **Open issues**: 1,391 · **Contributors**: 156
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 1818 · **Open PRs**: 332 · **Closed issues**: 1096 · **Open issues**: 290 · **Commits**: 5086
+- **Releases**: 205 · **Merged PRs**: 1874 · **Open PRs**: 342 · **Closed issues**: 1099 · **Open issues**: 292 · **Commits**: 5149
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 6 | 163 | 127 | 17 | 31 | 454 |
-| last60d | 2026-10-17 | 10 | 248 | 175 | 29 | 58 | 706 |
-| 90d | 2026-09-17 | 16 | 312 | 223 | 59 | 79 | 820 |
-| last180d | 2026-06-19 | 40 | 558 | 302 | 152 | 179 | 1398 |
-| 360d | 2025-12-21 | 100 | 1148 | 332 | 501 | 277 | 2607 |
-| last720d | 2024-12-26 | 100 | 1818 | 332 | 1096 | 290 | 5086 |
+| 30d | 2026-11-18 | 7 | 210 | 137 | 18 | 33 | 516 |
+| last60d | 2026-10-19 | 11 | 302 | 184 | 31 | 59 | 768 |
+| 90d | 2026-09-19 | 17 | 360 | 230 | 61 | 78 | 882 |
+| last180d | 2026-06-21 | 38 | 610 | 312 | 153 | 180 | 1460 |
+| 360d | 2025-12-23 | 100 | 1200 | 342 | 492 | 278 | 2669 |
+| last720d | 2024-12-28 | 100 | 1874 | 342 | 1099 | 292 | 5149 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/charmbracelet/crush/releases/download/v1.0.0/checksums.txt) | 6.0 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/checksums.txt.sigstore.json) | 10.2 KiB | `other` |
-| [crush-1.0.0-1-aarch64.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1-aarch64.pkg.tar.zst) | 27.1 MiB | `other` |
-| [crush-1.0.0-1-armv7h.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1-armv7h.pkg.tar.zst) | 27.3 MiB | `other` |
-| [crush-1.0.0-1-i686.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1-i686.pkg.tar.zst) | 27.4 MiB | `other` |
-| [crush-1.0.0-1-x86_64.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1-x86_64.pkg.tar.zst) | 29.5 MiB | `other` |
-| [crush-1.0.0-1.aarch64.rpm](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1.aarch64.rpm) | 29.1 MiB | `runtime/rpm/aarch64` |
-| [crush-1.0.0-1.armv7hl.rpm](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1.armv7hl.rpm) | 29.7 MiB | `runtime/rpm/armv7hl` |
-| [crush-1.0.0-1.i386.rpm](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1.i386.rpm) | 29.6 MiB | `other` |
-| [crush-1.0.0-1.x86_64.rpm](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0-1.x86_64.rpm) | 31.7 MiB | `runtime/rpm/x86_64` |
-| [crush-1.0.0.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0.tar.gz) | 5.2 MiB | `native/unknown` |
-| [crush-1.0.0.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush-1.0.0.tar.gz.sbom.json) | 494.7 KiB | `other` |
-| [crush_1.0.0_aarch64.apk](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_aarch64.apk) | 29.5 MiB | `other` |
-| [crush_1.0.0_amd64.deb](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_amd64.deb) | 30.7 MiB | `runtime/deb/amd64` |
-| [crush_1.0.0_Android_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Android_arm64.tar.gz) | 30.4 MiB | `native/linux/arm64` |
-| [crush_1.0.0_Android_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Android_arm64.tar.gz.sbom.json) | 284.6 KiB | `other` |
-| [crush_1.0.0_arm64.deb](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_arm64.deb) | 28.3 MiB | `runtime/deb/arm64` |
-| [crush_1.0.0_armhf.deb](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_armhf.deb) | 28.7 MiB | `runtime/deb/armhf` |
-| [crush_1.0.0_armv7.apk](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_armv7.apk) | 30.0 MiB | `other` |
-| [crush_1.0.0_Darwin_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Darwin_arm64.tar.gz) | 29.7 MiB | `native/darwin/arm64` |
-| [crush_1.0.0_Darwin_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Darwin_arm64.tar.gz.sbom.json) | 288.7 KiB | `native/darwin/arm64` |
-| [crush_1.0.0_Darwin_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Darwin_x86_64.tar.gz) | 32.1 MiB | `native/darwin/x64` |
-| [crush_1.0.0_Darwin_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Darwin_x86_64.tar.gz.sbom.json) | 290.8 KiB | `native/darwin/x64` |
-| [crush_1.0.0_Freebsd_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_arm64.tar.gz) | 28.1 MiB | `native/linux/arm64` |
-| [crush_1.0.0_Freebsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_arm64.tar.gz.sbom.json) | 289.1 KiB | `other` |
-| [crush_1.0.0_Freebsd_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_armv7.tar.gz) | 30.3 MiB | `native/linux/arm` |
-| [crush_1.0.0_Freebsd_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_armv7.tar.gz.sbom.json) | 284.0 KiB | `other` |
-| [crush_1.0.0_Freebsd_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_i386.tar.gz) | 29.6 MiB | `native/linux/x86` |
-| [crush_1.0.0_Freebsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_i386.tar.gz.sbom.json) | 283.5 KiB | `other` |
-| [crush_1.0.0_Freebsd_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_x86_64.tar.gz) | 30.5 MiB | `native/linux/x64` |
-| [crush_1.0.0_Freebsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Freebsd_x86_64.tar.gz.sbom.json) | 291.2 KiB | `other` |
-| [crush_1.0.0_i386.deb](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_i386.deb) | 28.7 MiB | `runtime/deb/i386` |
-| [crush_1.0.0_Linux_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_arm64.tar.gz) | 28.3 MiB | `native/linux/arm64` |
-| [crush_1.0.0_Linux_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_arm64.tar.gz.sbom.json) | 286.4 KiB | `native/linux/arm64` |
-| [crush_1.0.0_Linux_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_armv7.tar.gz) | 28.7 MiB | `native/linux/arm` |
-| [crush_1.0.0_Linux_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_armv7.tar.gz.sbom.json) | 286.4 KiB | `native/linux/arm` |
-| [crush_1.0.0_Linux_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_i386.tar.gz) | 28.7 MiB | `native/linux/x86` |
-| [crush_1.0.0_Linux_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_i386.tar.gz.sbom.json) | 285.9 KiB | `native/linux/x86` |
-| [crush_1.0.0_Linux_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_x86_64.tar.gz) | 30.7 MiB | `native/linux/x64` |
-| [crush_1.0.0_Linux_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_x86_64.tar.gz.sbom.json) | 288.4 KiB | `native/linux/x64` |
-| [crush_1.0.0_Netbsd_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_arm64.tar.gz) | 28.9 MiB | `native/linux/arm64` |
-| [crush_1.0.0_Netbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_arm64.tar.gz.sbom.json) | 283.5 KiB | `other` |
-| [crush_1.0.0_Netbsd_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_armv7.tar.gz) | 30.3 MiB | `native/linux/arm` |
-| [crush_1.0.0_Netbsd_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_armv7.tar.gz.sbom.json) | 283.5 KiB | `other` |
-| [crush_1.0.0_Netbsd_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_i386.tar.gz) | 29.6 MiB | `native/linux/x86` |
-| [crush_1.0.0_Netbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_i386.tar.gz.sbom.json) | 282.9 KiB | `other` |
-| [crush_1.0.0_Netbsd_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_x86_64.tar.gz) | 31.4 MiB | `native/linux/x64` |
-| [crush_1.0.0_Netbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Netbsd_x86_64.tar.gz.sbom.json) | 285.5 KiB | `other` |
-| [crush_1.0.0_Openbsd_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_arm64.tar.gz) | 28.9 MiB | `native/linux/arm64` |
-| [crush_1.0.0_Openbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_arm64.tar.gz.sbom.json) | 284.0 KiB | `other` |
-| [crush_1.0.0_Openbsd_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_armv7.tar.gz) | 30.3 MiB | `native/linux/arm` |
-| [crush_1.0.0_Openbsd_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_armv7.tar.gz.sbom.json) | 284.0 KiB | `other` |
-| [crush_1.0.0_Openbsd_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_i386.tar.gz) | 29.6 MiB | `native/linux/x86` |
-| [crush_1.0.0_Openbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_i386.tar.gz.sbom.json) | 283.5 KiB | `other` |
-| [crush_1.0.0_Openbsd_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_x86_64.tar.gz) | 31.5 MiB | `native/linux/x64` |
-| [crush_1.0.0_Openbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Openbsd_x86_64.tar.gz.sbom.json) | 286.0 KiB | `other` |
-| [crush_1.0.0_Windows_arm64.zip](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Windows_arm64.zip) | 28.3 MiB | `native/win/arm64` |
-| [crush_1.0.0_Windows_arm64.zip.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Windows_arm64.zip.sbom.json) | 297.2 KiB | `native/win/arm64` |
-| [crush_1.0.0_Windows_i386.zip](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Windows_i386.zip) | 29.7 MiB | `native/win/x64` |
-| [crush_1.0.0_Windows_i386.zip.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Windows_i386.zip.sbom.json) | 296.6 KiB | `native/win/x64` |
-| [crush_1.0.0_Windows_x86_64.zip](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Windows_x86_64.zip) | 31.2 MiB | `native/win/x64` |
-| [crush_1.0.0_Windows_x86_64.zip.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Windows_x86_64.zip.sbom.json) | 299.3 KiB | `native/win/x64` |
-| [crush_1.0.0_x86.apk](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_x86.apk) | 30.1 MiB | `other` |
-| [crush_1.0.0_x86_64.apk](https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_x86_64.apk) | 32.2 MiB | `other` |
-| [packslip.sigstore.json](https://github.com/charmbracelet/crush/releases/download/v1.0.0/packslip.sigstore.json) | 27.4 KiB | `other` |
+| [checksums.txt](https://github.com/charmbracelet/crush/releases/download/v1.1.0/checksums.txt) | 6.0 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/checksums.txt.sigstore.json) | 9.9 KiB | `other` |
+| [crush-1.1.0-1-aarch64.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1-aarch64.pkg.tar.zst) | 27.2 MiB | `other` |
+| [crush-1.1.0-1-armv7h.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1-armv7h.pkg.tar.zst) | 27.4 MiB | `other` |
+| [crush-1.1.0-1-i686.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1-i686.pkg.tar.zst) | 27.5 MiB | `other` |
+| [crush-1.1.0-1-x86_64.pkg.tar.zst](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1-x86_64.pkg.tar.zst) | 29.6 MiB | `other` |
+| [crush-1.1.0-1.aarch64.rpm](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1.aarch64.rpm) | 29.2 MiB | `runtime/rpm/aarch64` |
+| [crush-1.1.0-1.armv7hl.rpm](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1.armv7hl.rpm) | 29.7 MiB | `runtime/rpm/armv7hl` |
+| [crush-1.1.0-1.i386.rpm](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1.i386.rpm) | 29.8 MiB | `other` |
+| [crush-1.1.0-1.x86_64.rpm](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0-1.x86_64.rpm) | 31.8 MiB | `runtime/rpm/x86_64` |
+| [crush-1.1.0.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0.tar.gz) | 5.3 MiB | `native/unknown` |
+| [crush-1.1.0.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush-1.1.0.tar.gz.sbom.json) | 499.5 KiB | `other` |
+| [crush_1.1.0_aarch64.apk](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_aarch64.apk) | 29.7 MiB | `other` |
+| [crush_1.1.0_amd64.deb](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_amd64.deb) | 30.8 MiB | `runtime/deb/amd64` |
+| [crush_1.1.0_Android_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Android_arm64.tar.gz) | 30.5 MiB | `native/linux/arm64` |
+| [crush_1.1.0_Android_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Android_arm64.tar.gz.sbom.json) | 286.6 KiB | `other` |
+| [crush_1.1.0_arm64.deb](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_arm64.deb) | 28.4 MiB | `runtime/deb/arm64` |
+| [crush_1.1.0_armhf.deb](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_armhf.deb) | 28.8 MiB | `runtime/deb/armhf` |
+| [crush_1.1.0_armv7.apk](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_armv7.apk) | 30.1 MiB | `other` |
+| [crush_1.1.0_Darwin_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_arm64.tar.gz) | 29.8 MiB | `native/darwin/arm64` |
+| [crush_1.1.0_Darwin_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_arm64.tar.gz.sbom.json) | 290.8 KiB | `native/darwin/arm64` |
+| [crush_1.1.0_Darwin_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_x86_64.tar.gz) | 32.2 MiB | `native/darwin/x64` |
+| [crush_1.1.0_Darwin_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_x86_64.tar.gz.sbom.json) | 292.8 KiB | `native/darwin/x64` |
+| [crush_1.1.0_Freebsd_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_arm64.tar.gz) | 28.2 MiB | `native/linux/arm64` |
+| [crush_1.1.0_Freebsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_arm64.tar.gz.sbom.json) | 291.2 KiB | `other` |
+| [crush_1.1.0_Freebsd_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_armv7.tar.gz) | 30.4 MiB | `native/linux/arm` |
+| [crush_1.1.0_Freebsd_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_armv7.tar.gz.sbom.json) | 286.1 KiB | `other` |
+| [crush_1.1.0_Freebsd_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_i386.tar.gz) | 29.8 MiB | `native/linux/x86` |
+| [crush_1.1.0_Freebsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_i386.tar.gz.sbom.json) | 285.5 KiB | `other` |
+| [crush_1.1.0_Freebsd_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_x86_64.tar.gz) | 30.6 MiB | `native/linux/x64` |
+| [crush_1.1.0_Freebsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Freebsd_x86_64.tar.gz.sbom.json) | 293.2 KiB | `other` |
+| [crush_1.1.0_i386.deb](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_i386.deb) | 28.8 MiB | `runtime/deb/i386` |
+| [crush_1.1.0_Linux_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_arm64.tar.gz) | 28.4 MiB | `native/linux/arm64` |
+| [crush_1.1.0_Linux_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_arm64.tar.gz.sbom.json) | 288.5 KiB | `native/linux/arm64` |
+| [crush_1.1.0_Linux_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_armv7.tar.gz) | 28.8 MiB | `native/linux/arm` |
+| [crush_1.1.0_Linux_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_armv7.tar.gz.sbom.json) | 288.5 KiB | `native/linux/arm` |
+| [crush_1.1.0_Linux_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_i386.tar.gz) | 28.8 MiB | `native/linux/x86` |
+| [crush_1.1.0_Linux_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_i386.tar.gz.sbom.json) | 287.9 KiB | `native/linux/x86` |
+| [crush_1.1.0_Linux_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_x86_64.tar.gz) | 30.8 MiB | `native/linux/x64` |
+| [crush_1.1.0_Linux_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_x86_64.tar.gz.sbom.json) | 290.5 KiB | `native/linux/x64` |
+| [crush_1.1.0_Netbsd_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_arm64.tar.gz) | 29.0 MiB | `native/linux/arm64` |
+| [crush_1.1.0_Netbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_arm64.tar.gz.sbom.json) | 285.5 KiB | `other` |
+| [crush_1.1.0_Netbsd_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_armv7.tar.gz) | 30.4 MiB | `native/linux/arm` |
+| [crush_1.1.0_Netbsd_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_armv7.tar.gz.sbom.json) | 285.5 KiB | `other` |
+| [crush_1.1.0_Netbsd_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_i386.tar.gz) | 29.7 MiB | `native/linux/x86` |
+| [crush_1.1.0_Netbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_i386.tar.gz.sbom.json) | 285.0 KiB | `other` |
+| [crush_1.1.0_Netbsd_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_x86_64.tar.gz) | 31.6 MiB | `native/linux/x64` |
+| [crush_1.1.0_Netbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Netbsd_x86_64.tar.gz.sbom.json) | 287.6 KiB | `other` |
+| [crush_1.1.0_Openbsd_arm64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_arm64.tar.gz) | 29.0 MiB | `native/linux/arm64` |
+| [crush_1.1.0_Openbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_arm64.tar.gz.sbom.json) | 286.1 KiB | `other` |
+| [crush_1.1.0_Openbsd_armv7.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_armv7.tar.gz) | 30.4 MiB | `native/linux/arm` |
+| [crush_1.1.0_Openbsd_armv7.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_armv7.tar.gz.sbom.json) | 286.1 KiB | `other` |
+| [crush_1.1.0_Openbsd_i386.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_i386.tar.gz) | 29.7 MiB | `native/linux/x86` |
+| [crush_1.1.0_Openbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_i386.tar.gz.sbom.json) | 285.5 KiB | `other` |
+| [crush_1.1.0_Openbsd_x86_64.tar.gz](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_x86_64.tar.gz) | 31.6 MiB | `native/linux/x64` |
+| [crush_1.1.0_Openbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Openbsd_x86_64.tar.gz.sbom.json) | 288.1 KiB | `other` |
+| [crush_1.1.0_Windows_arm64.zip](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_arm64.zip) | 28.4 MiB | `native/win/arm64` |
+| [crush_1.1.0_Windows_arm64.zip.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_arm64.zip.sbom.json) | 299.3 KiB | `native/win/arm64` |
+| [crush_1.1.0_Windows_i386.zip](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_i386.zip) | 29.8 MiB | `native/win/x64` |
+| [crush_1.1.0_Windows_i386.zip.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_i386.zip.sbom.json) | 298.7 KiB | `native/win/x64` |
+| [crush_1.1.0_Windows_x86_64.zip](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_x86_64.zip) | 31.3 MiB | `native/win/x64` |
+| [crush_1.1.0_Windows_x86_64.zip.sbom.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_x86_64.zip.sbom.json) | 301.3 KiB | `native/win/x64` |
+| [crush_1.1.0_x86.apk](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_x86.apk) | 30.2 MiB | `other` |
+| [crush_1.1.0_x86_64.apk](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_x86_64.apk) | 32.3 MiB | `other` |
+| [packslip.sigstore.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/packslip.sigstore.json) | 27.1 KiB | `other` |
 
 ## Improve this data
 
@@ -134,4 +134,4 @@ Install metadata for crush lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:16:53Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:37:56Z._
