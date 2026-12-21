@@ -38,22 +38,22 @@ x install crush
 
 ## 流行度
 
-- **Star**: 29,787 · **Fork**: 2,436 · **开放 issue**: 1,393 · **贡献者**: 156
+- **Star**: 29,796 · **Fork**: 2,437 · **开放 issue**: 1,393 · **贡献者**: 156
 
 ## 累计统计
 
-- **发布数**: 205 · **已合并 PR**: 1910 · **开放 PR**: 328 · **已关闭 issue**: 1099 · **开放 issue**: 294 · **提交数**: 5187
+- **发布数**: 205 · **已合并 PR**: 1910 · **开放 PR**: 330 · **已关闭 issue**: 1099 · **开放 issue**: 294 · **提交数**: 5187
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 6 | 231 | 119 | 17 | 33 | 554 |
-| last60d | 2026-10-21 | 11 | 334 | 169 | 31 | 60 | 806 |
-| 90d | 2026-09-21 | 17 | 391 | 213 | 61 | 80 | 920 |
-| last180d | 2026-06-23 | 38 | 638 | 297 | 148 | 177 | 1498 |
-| 360d | 2025-12-25 | 100 | 1235 | 328 | 492 | 280 | 2707 |
-| last720d | 2024-12-30 | 100 | 1910 | 328 | 1099 | 294 | 5187 |
+| 30d | 2026-11-21 | 6 | 225 | 115 | 16 | 33 | 493 |
+| last60d | 2026-10-22 | 11 | 334 | 169 | 30 | 59 | 777 |
+| 90d | 2026-09-22 | 15 | 387 | 214 | 58 | 79 | 886 |
+| last180d | 2026-06-24 | 38 | 633 | 299 | 147 | 177 | 1461 |
+| 360d | 2025-12-26 | 100 | 1235 | 330 | 491 | 280 | 2696 |
+| last720d | 2024-12-31 | 100 | 1910 | 330 | 1099 | 294 | 5187 |
 
 ## Release 资产
 
@@ -125,6 +125,14 @@ x install crush
 | [crush_1.1.0_x86_64.apk](https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_x86_64.apk) | 32.3 MiB | `other` |
 | [packslip.sigstore.json](https://github.com/charmbracelet/crush/releases/download/v1.1.0/packslip.sigstore.json) | 27.1 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/crush) 上共有 **18** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.105.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 crush 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `crush` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -134,4 +142,4 @@ crush 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:18:17Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:54:22Z._
