@@ -14,11 +14,11 @@ x install crush
 
 ## Code insight
 
-Total: **266,996** lines of code across **1567** files in the top 5 languages.
+Total: **270,568** lines of code across **1579** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 251,741 | 40,348 | 38,290 | 1526 |
+| Go | 255,313 | 40,952 | 38,712 | 1538 |
 | Yaml | 9,063 | 5 | 833 | 16 |
 | Json | 2,235 | 0 | 0 | 3 |
 | Svg | 1,624 | 2 | 7 | 6 |
@@ -38,22 +38,22 @@ Total: **266,996** lines of code across **1567** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,816 · **Forks**: 2,448 · **Open issues**: 1,393 · **Contributors**: 158
+- **Stars**: 29,832 · **Forks**: 2,445 · **Open issues**: 1,393 · **Contributors**: 158
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 1942 · **Open PRs**: 350 · **Closed issues**: 1104 · **Open issues**: 289 · **Commits**: 5333
+- **Releases**: 205 · **Merged PRs**: 1967 · **Open PRs**: 336 · **Closed issues**: 1106 · **Open issues**: 287 · **Commits**: 5359
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 254 | 136 | 17 | 29 | 638 |
-| last60d | 2026-10-24 | 10 | 357 | 189 | 32 | 55 | 923 |
-| 90d | 2026-09-24 | 15 | 412 | 232 | 57 | 74 | 1032 |
-| last180d | 2026-06-26 | 37 | 657 | 319 | 150 | 171 | 1607 |
-| 360d | 2025-12-28 | 100 | 1265 | 350 | 493 | 276 | 2842 |
-| last720d | 2025-01-02 | 100 | 1942 | 350 | 1104 | 289 | 5333 |
+| 30d | 2026-11-24 | 6 | 272 | 118 | 18 | 28 | 664 |
+| last60d | 2026-10-25 | 10 | 382 | 174 | 33 | 54 | 949 |
+| 90d | 2026-09-25 | 15 | 435 | 215 | 59 | 72 | 1058 |
+| last180d | 2026-06-27 | 37 | 678 | 305 | 150 | 167 | 1633 |
+| 360d | 2025-12-29 | 100 | 1289 | 336 | 495 | 273 | 2868 |
+| last720d | 2025-01-03 | 100 | 1967 | 336 | 1106 | 287 | 5359 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for crush lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:22:03Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:23:37Z._
